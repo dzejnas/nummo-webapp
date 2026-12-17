@@ -15,7 +15,7 @@
 
 IBU · IT 2001 Web Programming · Džejna Sejfić
 
-**Live app:** _coming soon_ · **API docs:** `/docs/` on the live app
+**Live app:** [https://app-production-1bb6b06e.up.railway.app](https://app-production-1bb6b06e.up.railway.app) · **API docs:** [https://app-production-1bb6b06e.up.railway.app/docs/](https://app-production-1bb6b06e.up.railway.app/docs/) · log in with a [test account](#roles-and-test-accounts)
 
 </div>
 
